@@ -1837,7 +1837,6 @@ PRODUCT_PACKAGES += \
     CneApp \
     IWlanService \
     MipayService \
-    PowerOffAlarm \
     SoterService \
     TimeService \
     TrustZoneAccessService \
@@ -1846,6 +1845,7 @@ PRODUCT_PACKAGES += \
     HotwordEnrollmentXGoogleHEXAGON_WIDEBAND \
     HotwordEnrollmentYGoogleHEXAGON_WIDEBAND \
     AtFwd2 \
+    PowerOffAlarm \
     QCC \
     QtiTelephonyService \
     QtiTelephony \
